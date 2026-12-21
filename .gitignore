@@ -1,4 +1,7 @@
 # File dati generati a runtime (evita conflitti binari)
+sqlite3.c
+sqlite3.h
+sqlite3.o
 *.bin
 *.db
 *.db-wal
