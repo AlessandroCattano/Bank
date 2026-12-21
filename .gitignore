@@ -1,0 +1,15 @@
+# File dati generati a runtime (evita conflitti binari)
+*.bin
+*.db
+*.db-wal
+*.db-shm
+
+# File compilati ed eseguibili (Windows e Linux)
+*.o
+*.exe
+banca
+
+# File locali di editor e sistema operativo
+.vscode/
+.DS_Store
+Thumbs.db
