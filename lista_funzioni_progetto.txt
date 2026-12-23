@@ -1,0 +1,47 @@
+struct cliente (usare std::Array <char, 20>) (nome, cognome, iban , saldo, username, password, bool attivo)
+struct admin (username , password, nome e cognome)
+
+struct nodo albero (std::string per le chiavi) struct unica ma 3 istanze diverse (cliente_username, cliente_iban, admin_username )
+
+ricerca b albero per username (login) e per iban (bonifico)
+
+registrazione nuovo utente: inserimento nel b albero per username ,inserimento anche su file, ma deve tenere aggiornata anche l'istanza albero iban senza aggiungere di nuovo sul file)
+
+lettura dei file utente e admin: inserimento nel b albero nel momento i cui si esegue il programma
+
+rimozione b albero (cancellare un account significa impostare il booleano dell account a false e salvare l'offset in un std:vector cosi da poter essere riutilizzato)
+
+ricerca inserimento(casuale di X clienti massimo) e rimozione hash table 
+
+classe utente con metodi: login e logout,versamento, prelievo,  registrazione(hashing), bonifico, visualizzazione lista movimenti (limitata alle prime X righe di database (stampa a step)), chiusura del conto
+
+classe admin con metodi: registrazione(hashing FNV-1a), login e logout, visualizza statistiche (NO CHIUSURA ACCOUNT, UN ADMIN NON SI CANCELLA DA SOLO)
+
+
+strutture.hpp
+#define dei file dati
+
+
+
+
+MAIN:
+struct sessione attiva
+
+menù a scelta: registrazione utente, login admin, registrazione admin, login utente.
+
+menù registrazione utente con inserimento dati utente.
+
+menù registrazione admin con inserimento dati admin.
+
+menù login admin.
+
+menù login utente.
+
+menù sessione attiva utente.
+menù sessione attiva admin.
+
+
+
+
+
+
